@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="carrinho.css">
+    <link rel="stylesheet" href="imagem.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho | Sarom Kids</title>
+</head>
+<body>
+
+<header></header>
+
+<nav class="navbar">
+     <div class="navbar-left">
+        <a href="index.html">
+            <img src="SaromLogo.png" alt="Sarom Kids" class="logo">
+        </a>
+        <div class="menu">
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+        </div>
+    </div>
+    <div class="acoes">
+        <a href="login.html" class="btn-login">Entrar</a>
+    </div>
+</nav>
+
+<section class="conteudo">
+    <h2>Seus Produtos</h2>
+
+    <div id="lista-carrinho"></div>
+
+    <div class="total" id="total"></div>
+
+    <div class="acoes">
+        <button id="limpar">Limpar Carrinho</button>
+        <button id="finalizar">Finalizar Compra</button>
+        <button id="ver-compras">Minhas Compras</button>
+    </div>
+</section>
+
+<script src="carrinho.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>

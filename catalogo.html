@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="catalogo.css">
+    <link rel="stylesheet" href="imagem.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | Sarom Kids</title>
+</head>
+<body>
+
+<header></header>
+
+<nav class="navbar">
+
+     <div class="navbar-left">
+        <a href="index.html">
+            <img src="SaromLogo.png" alt="Sarom Kids" class="logo">
+        </a>
+
+
+        <div class="menu">
+            <a href="index.html">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">Contato</a>
+        </div>
+    </div>
+
+    <div class="acoes">
+        <a href="carrinho.html" class="btn-carrinho">Carrinho</a>
+        <a href="login.html" class="btn-login">Entrar</a>
+    </div>
+</nav>
+
+<section class="filtros">
+    <button onclick="filtrarProdutos('todos')">Todos</button>
+    <button onclick="filtrarProdutos('masculino')">Masculino</button>
+    <button onclick="filtrarProdutos('feminino')">Feminino</button>
+</section>
+
+<section class="catalogo">
+
+    <section class="catalogo">
+
+    <!-- FEMININO -->
+    <div class="produto feminino">
+        <img src="roupa1.jpg">
+        <h3>Vestido Floral</h3>
+        <p>R$ 89,90</p>
+        <button onclick="adicionarCarrinho('Vestido Floral', 89.90)">Comprar</button>
+    </div>
+
+    <div class="produto feminino">
+        <img src="roupa4.jpg">
+        <h3>Conjunto Menina Verão</h3>
+        <p>R$ 69,90</p>
+        <button onclick="adicionarCarrinho('Conjunto Menina Verão', 69.90)">Comprar</button>
+    </div>
+
+    <div class="produto feminino">
+        <img src="roupa5.jpg">
+        <h3>Blusa Infantil Rosa</h3>
+        <p>R$ 39,90</p>
+        <button onclick="adicionarCarrinho('Blusa Infantil Rosa', 39.90)">Comprar</button>
+    </div>
+
+    <div class="produto feminino">
+        <img src="roupa6.jpg">
+        <h3>Saia Jeans Infantil</h3>
+        <p>R$ 59,90</p>
+        <button onclick="adicionarCarrinho('Saia Jeans Infantil', 59.90)">Comprar</button>
+    </div>
+
+    <div class="produto feminino">
+        <img src="roupa7.jpg">
+        <h3>Body Bebê Floral</h3>
+        <p>R$ 45,90</p>
+        <button onclick="adicionarCarrinho('Body Bebê Floral', 45.90)">Comprar</button>
+    </div>
+
+    <!-- MASCULINO -->
+    <div class="produto masculino">
+        <img src="roupa2.jpg">
+        <h3>Conjunto Menino</h3>
+        <p>R$ 79,90</p>
+        <button onclick="adicionarCarrinho('Conjunto Menino', 79.90)">Comprar</button>
+    </div>
+
+    <div class="produto masculino">
+        <img src="roupa8.jpg">
+        <h3>Camiseta Infantil Azul</h3>
+        <p>R$ 35,90</p>
+        <button onclick="adicionarCarrinho('Camiseta Infantil Azul', 35.90)">Comprar</button>
+    </div>
+
+    <div class="produto masculino">
+        <img src="roupa9.jpg">
+        <h3>Bermuda Infantil Moletom</h3>
+        <p>R$ 49,90</p>
+        <button onclick="adicionarCarrinho('Bermuda Infantil Moletom', 49.90)">Comprar</button>
+    </div>
+
+    <div class="produto masculino">
+        <img src="roupa10.jpg">
+        <h3>Conjunto Esportivo Infantil</h3>
+        <p>R$ 99,90</p>
+        <button onclick="adicionarCarrinho('Conjunto Esportivo Infantil', 99.90)">Comprar</button>
+    </div>
+
+    <div class="produto masculino">
+        <img src="roupa11.jpg">
+        <h3>Calça Jeans Infantil</h3>
+        <p>R$ 89,90</p>
+        <button onclick="adicionarCarrinho('Calça Jeans Infantil', 89.90)">Comprar</button>
+    </div>
+
+    <div class="produto masculino">
+        <img src="roupa12.jpg">
+        <h3>Calça Plinçada Infantil</h3>
+        <p>R$ 89,90</p>
+        <button onclick="adicionarCarrinho('Calça Plinçada Infantil', 89.90)">Comprar</button>
+    </div>
+
+    <div class="produto masculino">
+        <img src="roupa13.jpg">
+        <h3>Calça Moletom Infantil</h3>
+        <p>R$ 89,90</p>
+        <button onclick="adicionarCarrinho('Calça Moletom Infantil', 89.90)">Comprar</button>
+    </div>
+
+    </section>
+</section>
+
+
+<section class="acoes-catalogo">
+    <button onclick="irParaPromocoes()">Ver Promoções</button>
+</section>
+
+<script src="catalogo.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>
